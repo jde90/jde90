@@ -46,11 +46,11 @@ _AI session 365-day totals cover 156 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 16,701 | 33K | 4.7M | 1,919.7M | 95.4M | 95.3% | 1,035 | 65.0h |
+| claude-opus-5 | 16,651 | 33K | 4.6M | 1,914.9M | 95.2M | 95.3% | 1,033 | 64.9h |
 | claude-sonnet-5-5 | 6,344 | 16K | 4.8M | 912.5M | 82.8M | 91.7% | 166 | 34.8h |
 | claude-opus-5-5 | 4,153 | 8K | 2.0M | 693.5M | 29.9M | 95.9% | 21 | 15.6h |
 | claude-fable-5-2 | 1,646 | 3K | 1.0M | 283.8M | 17.8M | 94.1% | 12 | 13.6h |
-| gpt-5.6-terra | 1,502 | 13.7M | 390K | 121.5M | 0 | 89.9% | 121 | 7.0h |
+| gpt-5.6-terra | 1,490 | 13.6M | 389K | 120.9M | 0 | 89.9% | 120 | 6.9h |
 | gpt-5.6-luna | 1,063 | 13.5M | 1.2M | 7.9M | 0 | 37.0% | 82 | 12.2h |
 | gpt-6.2-sol | 476 | 11.4M | 113K | 64.5M | 0 | 84.9% | 6 | 1.4h |
 | deepseek-v4.1-flash-free | 351 | 1.8M | 101K | 53.2M | 0 | 96.6% | 7 | 0.9h |
@@ -62,9 +62,9 @@ _AI session 365-day totals cover 156 days of local assistant session history (no
 | claude-haiku-5-5 | 9 | 20 | 1K | 551K | 72K | 88.3% | 1 | 0.0h |
 | big-pickle | 6 | 277K | 855 | 530K | 0 | 65.7% | 1 | 0.0h |
 | nemotron-3.5-lightning-free | 3 | 64K | 601 | 88K | 0 | 57.6% | 1 | 0.0h |
-| **Total** | **32,443** | **44.0M** | **14.5M** | **4,073.3M** | **226.2M** | **93.8%** | **1,313** | **151.2h** |
+| **Total** | **32,381** | **43.9M** | **14.4M** | **4,067.9M** | **226.0M** | **93.8%** | **1,310** | **151.0h** |
 
-_4,358.1M total tokens processed. 93.8% cache hit rate._
+_4,352.4M total tokens processed. 93.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -130,7 +130,7 @@ _37,469.4M total tokens processed. 95.5% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-11-28 12:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-11-28 13:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
