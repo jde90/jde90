@@ -22,36 +22,36 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | unavailable | 46.6h | 130h | ~1768h* |
-| Input activity (Mac) | 7.9h | 41.7h | 89.8h | ~1450h* |
-| Interactive human attention | 5.3h | 39.6h | 93.6h | 534.1h |
-| Interactive AI generation | 10.7h | 91.7h | 140.4h | 853.5h |
+| Screen time (Mac) | unavailable | 38.3h | 124.8h | ~1768h* |
+| Input activity (Mac) | 6.7h | 42h | 96.5h | ~1493h* |
+| Interactive human attention | 6.8h | 37.9h | 96.7h | 540.9h |
+| Interactive AI generation | 7.9h | 89.9h | 145.4h | 861.4h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.9h |
-| Worker/headless AI generation | 2.1h | 22.9h | 64.1h | 236.7h |
-| Additive observed work | 18.0h | 154.2h | 298.0h | 1,624.9h |
-| Interactive sessions | 51 | 1,336 | 1,483 | 2,109 |
-| Worker sessions | 71 | 349 | 1,126 | 4,722 |
+| Worker/headless AI generation | 2.1h | 21.8h | 64.3h | 238.8h |
+| Additive observed work | 16.8h | 149.6h | 306.4h | 1,641.7h |
+| Interactive sessions | 32 | 1,328 | 1,476 | 2,110 |
+| Worker sessions | 39 | 301 | 1,092 | 4,724 |
 
-_Screen time from screen-time-history:daily-observations; collection status: ok, unavailable (pmset-failed:TimeoutExpired). *365-day estimate uses observed calendar coverage._
+_Screen time from screen-time-history:daily-observations; collection status: stale, unavailable (pmset-failed:TimeoutExpired). *365-day estimate uses observed calendar coverage._
 
-_Input activity from macos-input-activity:idle-cutoff-300s (time from each keyboard, mouse or trackpad input until 5 idle minutes); collection status: ok. Input sampling began 2026-11-10 (22.6 of 28 days sampled); earlier days are not counted. *365-day estimate uses sampled calendar coverage._
+_Input activity from macos-input-activity:idle-cutoff-300s (time from each keyboard, mouse or trackpad input until 5 idle minutes); collection status: ok. Input sampling began 2026-11-10 (23.6 of 28 days sampled); earlier days are not counted. *365-day estimate uses sampled calendar coverage._
 
 _Periods are completed local calendar days ending at midnight; today is excluded._
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 161 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 162 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 17,440 | 34K | 4.7M | 2,276.7M | 110.6M | 95.4% | 1,084 | 65.4h |
+| claude-opus-5 | 17,459 | 34K | 4.7M | 2,277.8M | 110.7M | 95.4% | 1,085 | 65.5h |
 | claude-sonnet-5-5 | 12,539 | 34K | 7.4M | 2,063.2M | 157.7M | 92.9% | 267 | 57.1h |
 | claude-opus-5-5 | 4,735 | 10K | 2.1M | 794.1M | 32.7M | 96.0% | 24 | 16.8h |
 | gpt-5.6-luna | 4,165 | 33.2M | 5.2M | 65.3M | 0 | 66.2% | 105 | 46.4h |
 | claude-fable-5-2 | 1,662 | 3K | 1.0M | 286.5M | 18.8M | 93.8% | 15 | 13.6h |
-| gpt-5.6-terra | 1,567 | 14.6M | 394K | 129.0M | 0 | 89.8% | 130 | 7.2h |
+| gpt-5.6-terra | 1,576 | 14.7M | 395K | 129.3M | 0 | 89.7% | 132 | 7.3h |
 | gpt-6.2-sol | 894 | 22.1M | 212K | 99.1M | 0 | 81.8% | 20 | 4.0h |
 | deepseek-v4.1-flash-free | 386 | 3.2M | 108K | 60.2M | 0 | 94.9% | 8 | 1.0h |
 | gpt-6.1-terra | 285 | 992K | 42K | 41.7M | 0 | 97.7% | 1 | 1.3h |
@@ -61,15 +61,15 @@ _AI session 365-day totals cover 161 days of local assistant session history (no
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | gpt-6.1-sol | 10 | 180K | 1K | 1.1M | 0 | 86.4% | 2 | 0.0h |
 | nemotron-3.5-lightning-free | 3 | 64K | 601 | 88K | 0 | 57.6% | 1 | 0.0h |
-| **Total** | **43,836** | **77.9M** | **21.4M** | **5,831.3M** | **319.9M** | **93.6%** | **1,436** | **213.7h** |
+| **Total** | **43,864** | **78.0M** | **21.4M** | **5,832.7M** | **320.0M** | **93.6%** | **1,439** | **213.8h** |
 
-_6,250.7M total tokens processed. 93.6% cache hit rate._
+_6,252.3M total tokens processed. 93.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 68,378 | 136K | 23.7M | 13,195.3M | 532.2M | 96.1% | 2,667 | 271.8h |
+| claude-opus-5 | 68,397 | 136K | 23.7M | 13,196.3M | 532.3M | 96.1% | 2,668 | 271.9h |
 | claude-sonnet-5 | 32,839 | 67K | 15.8M | 11,513.9M | 467.5M | 96.1% | 292 | 152.1h |
 | claude-sonnet-5-5 | 18,535 | 49K | 9.6M | 3,314.8M | 222.8M | 93.7% | 317 | 79.4h |
 | claude-opus-5-5 | 16,126 | 38K | 6.9M | 3,222.0M | 121.6M | 96.4% | 72 | 78.3h |
@@ -77,7 +77,7 @@ _6,250.7M total tokens processed. 93.6% cache hit rate._
 | gpt-5.6-luna | 11,903 | 107.7M | 11.6M | 228.8M | 0 | 68.0% | 852 | 76.3h |
 | big-pickle | 10,424 | 52.5M | 4.0M | 1,024.3M | 0 | 95.1% | 149 | 53.6h |
 | claude-opus-4-8 | 5,837 | 11K | 6.9M | 1,606.9M | 98.3M | 94.2% | 46 | 42.5h |
-| gpt-5.6-terra | 5,038 | 49.7M | 1.3M | 394.9M | 0 | 88.8% | 450 | 26.9h |
+| gpt-5.6-terra | 5,047 | 49.8M | 1.3M | 395.2M | 0 | 88.8% | 452 | 27.0h |
 | gpt-6.1-sol | 4,810 | 14.5M | 1.0M | 751.1M | 0 | 98.1% | 22 | 32.7h |
 | deepseek-v4-flash-free | 3,290 | 10.5M | 1.1M | 331.3M | 0 | 96.9% | 37 | 14.8h |
 | gpt-5.5 | 2,285 | 8.8M | 389K | 140.5M | 0 | 94.1% | 301 | 9.8h |
@@ -110,9 +110,9 @@ _6,250.7M total tokens processed. 93.6% cache hit rate._
 | pool-account-management | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
 | claude-fable-5-1 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.1h |
 | claude-opus-4-8-fast | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **201,107** | **362.7M** | **88.7M** | **37,954.0M** | **1,470.8M** | **95.4%** | **5,422** | **953.4h** |
+| **Total** | **201,135** | **362.8M** | **88.8M** | **37,955.4M** | **1,470.9M** | **95.4%** | **5,425** | **953.6h** |
 
-_39,876.3M total tokens processed. 95.4% cache hit rate._
+_39,877.9M total tokens processed. 95.4% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -130,7 +130,7 @@ _39,876.3M total tokens processed. 95.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-04 05:13 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-04 06:19 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
