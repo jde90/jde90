@@ -22,32 +22,32 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | unavailable | 29.2h | 120.7h | ~1768h* |
-| Input activity (Mac) | 8h | 43.1h | 104.5h | ~1551h* |
-| Interactive human attention | 9.1h | 41.3h | 104.1h | 550.0h |
-| Interactive AI generation | 13.5h | 85.2h | 157.3h | 874.9h |
+| Screen time (Mac) | unavailable | 22.6h | 115.8h | ~1768h* |
+| Input activity (Mac) | 7.3h | 45.5h | 111.8h | ~1594h* |
+| Interactive human attention | 7.4h | 43.0h | 109.5h | 557.4h |
+| Interactive AI generation | 15.8h | 84.6h | 171.9h | 890.7h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.9h |
-| Worker/headless AI generation | 2.5h | 19.2h | 65.3h | 241.3h |
-| Additive observed work | 25.1h | 145.8h | 326.7h | 1,666.8h |
-| Interactive sessions | 78 | 1,146 | 1,542 | 2,182 |
-| Worker sessions | 79 | 330 | 1,137 | 4,803 |
+| Worker/headless AI generation | 2.5h | 19.6h | 65.6h | 243.8h |
+| Additive observed work | 25.7h | 147.3h | 347.0h | 1,692.5h |
+| Interactive sessions | 51 | 1,134 | 1,536 | 2,183 |
+| Worker sessions | 41 | 290 | 1,103 | 4,805 |
 
 _Screen time from screen-time-history:daily-observations; collection status: stale, unavailable (pmset-failed:TimeoutExpired). *365-day estimate uses observed calendar coverage._
 
-_Input activity from macos-input-activity:idle-cutoff-300s (time from each keyboard, mouse or trackpad input until 5 idle minutes); collection status: ok. Input sampling began 2026-11-10 (24.6 of 28 days sampled); earlier days are not counted. *365-day estimate uses sampled calendar coverage._
+_Input activity from macos-input-activity:idle-cutoff-300s (time from each keyboard, mouse or trackpad input until 5 idle minutes); collection status: ok. Input sampling began 2026-11-10 (25.6 of 28 days sampled); earlier days are not counted. *365-day estimate uses sampled calendar coverage._
 
 _Periods are completed local calendar days ending at midnight; today is excluded._
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 163 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 164 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 17,245 | 34K | 4.7M | 2,231.4M | 109.5M | 95.3% | 1,091 | 65.6h |
-| claude-sonnet-5-5 | 16,286 | 42K | 8.6M | 2,632.6M | 176.6M | 93.7% | 274 | 81.9h |
+| claude-opus-5 | 17,273 | 34K | 4.7M | 2,233.3M | 109.7M | 95.3% | 1,094 | 65.9h |
+| claude-sonnet-5-5 | 16,289 | 42K | 8.6M | 2,632.9M | 176.6M | 93.7% | 274 | 81.9h |
 | claude-opus-5-5 | 4,419 | 9K | 2.0M | 749.1M | 31.3M | 96.0% | 23 | 15.7h |
 | gpt-5.6-luna | 4,204 | 35.3M | 5.3M | 65.8M | 0 | 65.1% | 112 | 47.2h |
 | claude-fable-5-2 | 1,662 | 3K | 1.0M | 286.5M | 18.8M | 93.8% | 15 | 13.6h |
@@ -61,17 +61,17 @@ _AI session 365-day totals cover 163 days of local assistant session history (no
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | gpt-6.1-sol | 10 | 180K | 1K | 1.1M | 0 | 86.4% | 2 | 0.0h |
 | nemotron-3.5-lightning-free | 3 | 64K | 601 | 88K | 0 | 57.6% | 1 | 0.0h |
-| **Total** | **47,428** | **88.1M** | **22.6M** | **6,314.1M** | **336.3M** | **93.7%** | **1,507** | **239.3h** |
+| **Total** | **47,459** | **88.1M** | **22.6M** | **6,316.3M** | **336.5M** | **93.7%** | **1,510** | **239.7h** |
 
-_6,761.3M total tokens processed. 93.7% cache hit rate._
+_6,763.6M total tokens processed. 93.7% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 69,483 | 139K | 24.1M | 13,265.6M | 537.0M | 96.1% | 2,748 | 277.0h |
+| claude-opus-5 | 69,511 | 139K | 24.1M | 13,267.5M | 537.2M | 96.1% | 2,751 | 277.3h |
 | claude-sonnet-5 | 32,839 | 67K | 15.8M | 11,513.9M | 467.5M | 96.1% | 292 | 152.1h |
-| claude-sonnet-5-5 | 22,591 | 57K | 11.0M | 3,921.7M | 245.4M | 94.1% | 329 | 105.8h |
+| claude-sonnet-5-5 | 22,594 | 57K | 11.0M | 3,922.0M | 245.4M | 94.1% | 329 | 105.8h |
 | claude-opus-5-5 | 16,126 | 38K | 6.9M | 3,222.0M | 121.6M | 96.4% | 72 | 78.3h |
 | gpt-5.6-sol | 15,334 | 70.0M | 3.4M | 1,270.5M | 0 | 94.8% | 800 | 80.3h |
 | gpt-5.6-luna | 11,944 | 109.8M | 11.6M | 229.3M | 0 | 67.6% | 860 | 77.1h |
@@ -110,9 +110,9 @@ _6,761.3M total tokens processed. 93.7% cache hit rate._
 | pool-account-management | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
 | claude-fable-5-1 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.1h |
 | claude-opus-4-8-fast | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **206,670** | **373.4M** | **90.6M** | **38,638.9M** | **1,498.2M** | **95.4%** | **5,576** | **987.1h** |
+| **Total** | **206,701** | **373.4M** | **90.6M** | **38,641.0M** | **1,498.3M** | **95.4%** | **5,579** | **987.5h** |
 
-_40,601.2M total tokens processed. 95.4% cache hit rate._
+_40,603.5M total tokens processed. 95.4% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -130,7 +130,7 @@ _40,601.2M total tokens processed. 95.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-06 05:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-06 06:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
