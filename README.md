@@ -29,8 +29,8 @@
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.9h |
 | Worker/headless AI generation | 2.5h | 19.6h | 65.6h | 243.8h |
 | Additive observed work | 25.7h | 147.3h | 347.0h | 1,692.5h |
-| Interactive sessions | 68 | 1,151 | 1,553 | 2,200 |
-| Worker sessions | 77 | 326 | 1,139 | 4,841 |
+| Interactive sessions | 73 | 1,156 | 1,558 | 2,205 |
+| Worker sessions | 82 | 331 | 1,144 | 4,846 |
 
 _Screen time from screen-time-history:daily-observations; collection status: stale, unavailable (pmset-failed:TimeoutExpired). *365-day estimate uses observed calendar coverage._
 
@@ -46,47 +46,47 @@ _AI session 365-day totals cover 164 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 17,423 | 44K | 9.0M | 2,808.6M | 185.2M | 93.8% | 273 | 88.3h |
-| claude-opus-5 | 17,347 | 34K | 4.7M | 2,233.2M | 109.2M | 95.3% | 1,093 | 66.3h |
-| gpt-5.6-luna | 4,234 | 35.9M | 5.3M | 67.0M | 0 | 65.1% | 112 | 47.5h |
+| claude-sonnet-5-5 | 17,534 | 45K | 9.0M | 2,825.4M | 186.1M | 93.8% | 273 | 89.1h |
+| claude-opus-5 | 17,352 | 34K | 4.7M | 2,233.3M | 109.3M | 95.3% | 1,094 | 66.3h |
+| gpt-5.6-luna | 4,278 | 36.2M | 5.3M | 68.7M | 0 | 65.5% | 114 | 47.7h |
 | claude-opus-5-5 | 4,162 | 9K | 1.9M | 705.0M | 29.6M | 96.0% | 21 | 15.0h |
 | claude-fable-5-2 | 1,662 | 3K | 1.0M | 286.5M | 18.8M | 93.8% | 15 | 13.6h |
-| gpt-5.6-terra | 1,634 | 15.1M | 400K | 129.2M | 0 | 89.5% | 138 | 7.6h |
-| gpt-6.2-sol | 1,314 | 32.7M | 308K | 105.2M | 0 | 76.2% | 88 | 5.3h |
+| gpt-5.6-terra | 1,638 | 15.2M | 401K | 129.2M | 0 | 89.4% | 139 | 7.6h |
+| gpt-6.2-sol | 1,391 | 34.8M | 328K | 112.5M | 0 | 76.4% | 92 | 5.7h |
 | deepseek-v4.1-flash-free | 386 | 3.2M | 108K | 60.2M | 0 | 94.9% | 8 | 1.0h |
-| gpt-6.1-terra | 285 | 992K | 42K | 41.7M | 0 | 97.7% | 1 | 1.3h |
+| gpt-6.1-terra | 316 | 1.3M | 44K | 46.8M | 0 | 97.2% | 2 | 1.6h |
 | gpt-6.2-astra | 110 | 2.5M | 30K | 9.6M | 0 | 78.9% | 2 | 0.5h |
-| nemotron-3.5-super-vl-free | 17 | 212K | 2K | 2.8M | 0 | 93.1% | 1 | 0.1h |
+| nemotron-3.5-super-vl-free | 61 | 412K | 20K | 4.9M | 0 | 92.3% | 2 | 0.2h |
 | nemotron-3.5-lightning-free | 13 | 149K | 2K | 364K | 0 | 70.9% | 2 | 0.0h |
 | glm-5.3-flash-free | 12 | 97K | 571 | 439K | 0 | 81.8% | 1 | 0.0h |
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | gpt-6.1-sol | 10 | 180K | 1K | 1.1M | 0 | 86.4% | 2 | 0.0h |
-| **Total** | **48,620** | **91.8M** | **22.9M** | **6,452.4M** | **343.0M** | **93.7%** | **1,528** | **246.5h** |
+| **Total** | **48,936** | **94.8M** | **23.0M** | **6,485.6M** | **343.8M** | **93.7%** | **1,537** | **248.4h** |
 
-_6,910.3M total tokens processed. 93.7% cache hit rate._
+_6,947.4M total tokens processed. 93.7% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 70,091 | 140K | 24.2M | 13,309.3M | 539.1M | 96.1% | 2,781 | 279.4h |
+| claude-opus-5 | 70,102 | 140K | 24.2M | 13,309.8M | 539.2M | 96.1% | 2,783 | 279.4h |
 | claude-sonnet-5 | 32,839 | 67K | 15.8M | 11,513.9M | 467.5M | 96.1% | 292 | 152.1h |
-| claude-sonnet-5-5 | 23,927 | 60K | 11.5M | 4,124.1M | 255.4M | 94.2% | 330 | 112.6h |
+| claude-sonnet-5-5 | 24,056 | 61K | 11.5M | 4,143.7M | 256.8M | 94.2% | 330 | 113.5h |
 | claude-opus-5-5 | 16,126 | 38K | 6.9M | 3,222.0M | 121.6M | 96.4% | 72 | 78.3h |
 | gpt-5.6-sol | 15,334 | 70.0M | 3.4M | 1,270.5M | 0 | 94.8% | 800 | 80.3h |
-| gpt-5.6-luna | 11,976 | 110.6M | 11.7M | 230.5M | 0 | 67.6% | 862 | 77.4h |
+| gpt-5.6-luna | 12,020 | 110.9M | 11.7M | 232.3M | 0 | 67.7% | 864 | 77.6h |
 | big-pickle | 10,424 | 52.5M | 4.0M | 1,024.3M | 0 | 95.1% | 149 | 53.6h |
 | claude-opus-4-8 | 5,837 | 11K | 6.9M | 1,606.9M | 98.3M | 94.2% | 46 | 42.5h |
-| gpt-5.6-terra | 5,149 | 50.7M | 1.4M | 399.1M | 0 | 88.7% | 461 | 27.5h |
+| gpt-5.6-terra | 5,153 | 50.7M | 1.4M | 399.2M | 0 | 88.7% | 462 | 27.5h |
 | gpt-6.1-sol | 4,810 | 14.5M | 1.0M | 751.1M | 0 | 98.1% | 22 | 32.7h |
 | deepseek-v4-flash-free | 3,290 | 10.5M | 1.1M | 331.3M | 0 | 96.9% | 37 | 14.8h |
 | gpt-5.5 | 2,285 | 8.8M | 389K | 140.5M | 0 | 94.1% | 301 | 9.8h |
 | claude-fable-5-2 | 1,662 | 3K | 1.0M | 286.5M | 18.8M | 93.8% | 15 | 13.6h |
-| gpt-6.2-sol | 1,314 | 32.7M | 308K | 105.2M | 0 | 76.2% | 88 | 5.3h |
+| gpt-6.2-sol | 1,391 | 34.8M | 328K | 112.5M | 0 | 76.4% | 92 | 5.7h |
 | gpt-6-luna | 885 | 6.7M | 146K | 120.8M | 0 | 94.7% | 25 | 3.7h |
 | deepseek-v4.1-flash-free | 536 | 4.9M | 138K | 80.2M | 0 | 94.2% | 13 | 1.4h |
 | claude-sonnet-4-6 | 360 | 468 | 254K | 62.6M | 3.4M | 94.8% | 3 | 1.8h |
-| gpt-6.1-terra | 309 | 1.0M | 45K | 43.1M | 0 | 97.6% | 2 | 1.3h |
+| gpt-6.1-terra | 340 | 1.4M | 48K | 48.2M | 0 | 97.1% | 3 | 1.6h |
 | claude-opus-4-6 | 255 | 305 | 160K | 51.4M | 2.5M | 95.3% | 2 | 1.6h |
 | muse-spark-1.2-contributor-free | 228 | 1.7M | 47K | 59.0M | 0 | 97.1% | 1 | 0.5h |
 | deepseek-v4-pro | 211 | 951K | 81K | 41.3M | 0 | 97.8% | 3 | 0.8h |
@@ -96,11 +96,11 @@ _6,910.3M total tokens processed. 93.7% cache hit rate._
 | nemotron-3-ultra-free | 109 | 3.0M | 8K | 9.3M | 0 | 75.6% | 5 | 0.8h |
 | longcat-2.5-preview-free | 102 | 149K | 9K | 12.3M | 0 | 98.8% | 1 | 0.3h |
 | deepseek-v4-flash | 71 | 178K | 26K | 13.5M | 0 | 98.7% | 1 | 0.1h |
+| nemotron-3.5-super-vl-free | 61 | 412K | 20K | 4.9M | 0 | 92.3% | 2 | 0.2h |
 | gpt-5.4-mini | 53 | 1.3M | 4K | 4.0M | 0 | 75.1% | 1 | 1.2h |
 | nemotron-3.5-lightning-free | 42 | 1.0M | 14K | 2.1M | 0 | 66.3% | 8 | 0.3h |
 | muse-spark-1.3-contributor-free | 27 | 114K | 4K | 2.2M | 0 | 95.1% | 2 | 0.0h |
 | glm-5.3-flash-free | 20 | 250K | 913 | 1.4M | 0 | 85.4% | 2 | 0.0h |
-| nemotron-3.5-super-vl-free | 17 | 212K | 2K | 2.8M | 0 | 93.1% | 1 | 0.1h |
 | claude-haiku-5-5 | 9 | 20 | 1K | 551K | 72K | 88.3% | 1 | 0.0h |
 | claude-haiku-4-5 | 5 | 17 | 1K | 103K | 415K | 20.0% | 4 | 0.0h |
 | mimo-v2.5-free | 5 | 454K | 3K | 16K | 0 | 3.5% | 5 | 0.0h |
@@ -110,9 +110,9 @@ _6,910.3M total tokens processed. 93.7% cache hit rate._
 | pool-account-management | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
 | claude-fable-5-1 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.1h |
 | claude-opus-4-8-fast | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **208,826** | **377.3M** | **91.2M** | **38,889.6M** | **1,510.3M** | **95.4%** | **5,632** | **997.2h** |
+| **Total** | **209,166** | **380.3M** | **91.3M** | **38,926.0M** | **1,511.8M** | **95.4%** | **5,642** | **999.2h** |
 
-_40,868.6M total tokens processed. 95.4% cache hit rate._
+_40,909.5M total tokens processed. 95.4% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -130,7 +130,7 @@ _40,868.6M total tokens processed. 95.4% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-07 02:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-07 03:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
