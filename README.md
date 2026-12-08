@@ -47,7 +47,7 @@ _AI session 365-day totals cover 166 days of local assistant session history (no
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-sonnet-5-5 | 19,823 | 49K | 9.8M | 3,176.1M | 205.0M | 93.9% | 277 | 104.1h |
-| claude-opus-5 | 17,328 | 34K | 4.8M | 2,216.3M | 108.9M | 95.3% | 1,106 | 66.9h |
+| claude-opus-5 | 17,289 | 34K | 4.7M | 2,212.8M | 108.8M | 95.3% | 1,104 | 66.8h |
 | gpt-5.6-luna | 4,303 | 37.6M | 5.4M | 68.9M | 0 | 64.7% | 115 | 48.2h |
 | claude-opus-5-5 | 4,052 | 9K | 1.8M | 690.7M | 29.2M | 95.9% | 21 | 14.4h |
 | gpt-5.6-terra | 1,779 | 15.4M | 400K | 132.6M | 0 | 89.6% | 147 | 7.7h |
@@ -62,9 +62,9 @@ _AI session 365-day totals cover 166 days of local assistant session history (no
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | gpt-6.1-sol | 10 | 180K | 1K | 1.1M | 0 | 86.4% | 2 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **51,728** | **105.1M** | **23.9M** | **6,844.1M** | **362.0M** | **93.6%** | **1,591** | **265.7h** |
+| **Total** | **51,689** | **105.1M** | **23.9M** | **6,840.6M** | **361.9M** | **93.6%** | **1,589** | **265.6h** |
 
-_7,335.3M total tokens processed. 93.6% cache hit rate._
+_7,331.6M total tokens processed. 93.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -132,7 +132,7 @@ _41,430.3M total tokens processed. 95.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-08 22:09 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-08 23:13 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
