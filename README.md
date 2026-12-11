@@ -25,11 +25,11 @@
 | Screen time (Mac) | unavailable | unavailable | 104h | ~1768h* |
 | Input activity (Mac) | 3.9h | 44.8h | 138.1h | ~1685h* |
 | Interactive human attention | 2.1h | 48.9h | 141.0h | 594.7h |
-| Interactive AI generation | 10.3h | 83.0h | 220.4h | 947.1h |
+| Interactive AI generation | 10.3h | 83.0h | 220.4h | 947.0h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.9h |
 | Worker/headless AI generation | 1.2h | 14.5h | 66.0h | 253.3h |
 | Additive observed work | 13.5h | 146.4h | 427.4h | 1,795.7h |
-| Interactive sessions | 168 | 2,020 | 3,755 | 4,441 |
+| Interactive sessions | 168 | 2,020 | 3,755 | 4,433 |
 | Worker sessions | 39 | 289 | 1,135 | 5,014 |
 
 _Screen time from screen-time-history:daily-observations; collection status: stale, unavailable (pmset-failed:TimeoutExpired). *365-day estimate uses observed calendar coverage._
@@ -48,14 +48,14 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 25,418 | 61K | 13.2M | 3,621.9M | 290.7M | 92.6% | 2,401 | 128.2h |
-| claude-opus-5 | 17,147 | 34K | 4.8M | 2,186.6M | 107.0M | 95.3% | 1,102 | 67.0h |
+| claude-sonnet-5-5 | 25,466 | 62K | 13.2M | 3,626.1M | 291.4M | 92.6% | 2,411 | 128.8h |
+| claude-opus-5 | 17,148 | 34K | 4.8M | 2,186.1M | 106.9M | 95.3% | 1,102 | 66.7h |
 | gpt-5.6-luna | 4,315 | 38.4M | 5.4M | 68.9M | 0 | 64.2% | 117 | 48.6h |
 | claude-opus-5-5 | 3,860 | 8K | 1.7M | 658.8M | 28.6M | 95.8% | 22 | 14.3h |
 | gpt-6.2-sol | 1,950 | 48.4M | 464K | 137.0M | 0 | 73.9% | 166 | 7.7h |
 | gpt-5.6-terra | 1,802 | 15.9M | 408K | 133.9M | 0 | 89.4% | 152 | 7.8h |
 | claude-haiku-5-5 | 1,606 | 3K | 1.5M | 91.0M | 11.6M | 88.7% | 157 | 0.8h |
-| claude-fable-5-2 | 1,534 | 3K | 945K | 268.5M | 17.5M | 93.9% | 15 | 11.7h |
+| claude-fable-5-2 | 1,488 | 3K | 915K | 261.4M | 17.2M | 93.8% | 15 | 11.5h |
 | deepseek-v4.1-flash-free | 386 | 3.2M | 108K | 60.2M | 0 | 94.9% | 8 | 1.0h |
 | gpt-6.1-terra | 316 | 1.3M | 44K | 46.8M | 0 | 97.2% | 2 | 1.6h |
 | nemotron-3.5-super-vl-free | 185 | 926K | 66K | 18.8M | 0 | 95.3% | 2 | 0.4h |
@@ -66,20 +66,20 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | gpt-6.1-sol | 10 | 180K | 1K | 1.1M | 0 | 86.4% | 2 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **58,852** | **111.8M** | **29.1M** | **7,316.2M** | **456.9M** | **92.8%** | **3,818** | **290.1h** |
+| **Total** | **58,855** | **111.9M** | **29.1M** | **7,312.9M** | **457.3M** | **92.8%** | **3,828** | **290.2h** |
 
-_7,914.2M total tokens processed. 92.8% cache hit rate._
+_7,911.3M total tokens processed. 92.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 72,294 | 144K | 24.9M | 13,455.3M | 549.4M | 96.1% | 2,957 | 289.8h |
-| claude-sonnet-5 | 33,021 | 67K | 16.1M | 11,525.1M | 469.0M | 96.1% | 319 | 152.5h |
-| claude-sonnet-5-5 | 32,582 | 79K | 16.0M | 5,019.3M | 366.9M | 93.2% | 2,474 | 154.5h |
+| claude-opus-5 | 72,318 | 144K | 24.9M | 13,456.6M | 549.5M | 96.1% | 2,958 | 289.8h |
+| claude-sonnet-5 | 33,012 | 67K | 16.1M | 11,524.5M | 468.9M | 96.1% | 318 | 152.5h |
+| claude-sonnet-5-5 | 32,641 | 79K | 16.0M | 5,026.8M | 367.8M | 93.2% | 2,478 | 155.1h |
 | claude-opus-5-5 | 16,265 | 38K | 6.9M | 3,243.3M | 123.0M | 96.3% | 75 | 79.3h |
 | gpt-5.6-sol | 15,334 | 70.0M | 3.4M | 1,270.5M | 0 | 94.8% | 800 | 80.3h |
-| gpt-5.6-luna | 12,067 | 113.5M | 11.8M | 232.4M | 0 | 67.2% | 874 | 78.7h |
+| gpt-5.6-luna | 12,068 | 113.6M | 11.8M | 232.4M | 0 | 67.2% | 874 | 78.7h |
 | big-pickle | 10,424 | 52.5M | 4.0M | 1,024.3M | 0 | 95.1% | 149 | 53.6h |
 | claude-opus-4-8 | 5,837 | 11K | 6.9M | 1,606.9M | 98.3M | 94.2% | 46 | 42.5h |
 | gpt-5.6-terra | 5,355 | 52.2M | 1.4M | 406.1M | 0 | 88.6% | 482 | 27.9h |
@@ -116,18 +116,18 @@ _7,914.2M total tokens processed. 92.8% cache hit rate._
 | pool-account-management | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
 | claude-fable-5-1 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.1h |
 | claude-opus-4-8-fast | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **222,747** | **398.6M** | **98.7M** | **40,116.2M** | **1,646.6M** | **95.1%** | **8,115** | **1,056.4h** |
+| **Total** | **222,822** | **398.7M** | **98.8M** | **40,124.5M** | **1,647.5M** | **95.1%** | **8,119** | **1,057.1h** |
 
-_42,260.2M total tokens processed. 95.1% cache hit rate._
+_42,269.5M total tokens processed. 95.1% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 53,434 | 7,576.8M | 217,313 | 41,921.9M | 5,936 |
-| Claude Code | 5,277 | 327.5M | 5,293 | 328.4M | 2,173 |
-| OpenCode 2 | 141 | 9.9M | 141 | 9.9M | 6 |
-| **Total** | **58,852** | **7,914.2M** | **222,747** | **42,260.2M** | **8,115** |
+| OpenCode | 53,404 | 7,572.0M | 217,371 | 41,930.2M | 5,938 |
+| Claude Code | 5,286 | 327.9M | 5,286 | 327.9M | 2,174 |
+| OpenCode 2 | 165 | 11.3M | 165 | 11.3M | 7 |
+| **Total** | **58,855** | **7,911.3M** | **222,822** | **42,269.5M** | **8,119** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -147,7 +147,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-11 21:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-11 22:04 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
