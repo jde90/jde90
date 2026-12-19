@@ -22,7 +22,7 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 5.6h | 100.8h | 77h | ~1768h* |
+| Screen time (Mac) | 5.6h | 99.3h | 77h | ~1768h* |
 | Input activity (Mac) | 3.5h | 23.2h | 146.4h | ~1606h* |
 | Interactive human attention | 3.9h | 24.7h | 156.3h | 624.5h |
 | Interactive AI generation | 8.3h | 40.7h | 259.7h | 1000.1h |
@@ -48,14 +48,14 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 31,156 | 74K | 15.9M | 4,106.5M | 372.2M | 91.7% | 4,940 | 166.9h |
+| claude-sonnet-5-5 | 31,094 | 73K | 15.8M | 4,095.9M | 371.2M | 91.7% | 4,940 | 166.5h |
 | claude-opus-5 | 16,473 | 32K | 4.9M | 2,027.8M | 101.0M | 95.3% | 1,124 | 70.4h |
-| gpt-5.6-luna | 4,302 | 38.2M | 5.4M | 68.6M | 0 | 64.2% | 122 | 48.5h |
-| claude-opus-5-5 | 3,301 | 7K | 1.4M | 564.6M | 25.3M | 95.7% | 23 | 12.8h |
+| gpt-5.6-luna | 4,300 | 38.1M | 5.4M | 68.6M | 0 | 64.3% | 120 | 48.4h |
+| claude-opus-5-5 | 3,254 | 7K | 1.4M | 556.9M | 24.6M | 95.8% | 22 | 12.6h |
 | gpt-6.2-sol | 2,046 | 50.7M | 486K | 138.4M | 0 | 73.2% | 180 | 8.0h |
 | gpt-5.6-terra | 1,838 | 15.4M | 546K | 135.8M | 59K | 89.7% | 140 | 8.9h |
 | claude-haiku-5-5 | 1,664 | 3K | 1.6M | 91.4M | 12.3M | 88.1% | 169 | 0.8h |
-| claude-fable-5-2 | 700 | 1K | 395K | 130.0M | 10.7M | 92.4% | 13 | 7.0h |
+| claude-fable-5-2 | 673 | 1K | 387K | 128.0M | 10.5M | 92.4% | 13 | 6.8h |
 | deepseek-v4.1-flash-free | 437 | 3.6M | 120K | 63.9M | 0 | 94.5% | 9 | 1.1h |
 | gpt-6.1-terra | 319 | 1.3M | 45K | 46.9M | 0 | 97.1% | 3 | 1.6h |
 | claude-sonnet-5 | 210 | 420 | 290K | 13.4M | 1.5M | 89.7% | 27 | 0.4h |
@@ -64,9 +64,9 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | nemotron-3.5-lightning-free | 10 | 84K | 1K | 276K | 0 | 76.6% | 1 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **62,767** | **113.7M** | **31.3M** | **7,417.6M** | **523.2M** | **92.1%** | **6,380** | **327.5h** |
+| **Total** | **62,629** | **113.6M** | **31.2M** | **7,397.4M** | **521.3M** | **92.1%** | **6,380** | **326.6h** |
 
-_8,086.0M total tokens processed. 92.1% cache hit rate._
+_8,063.7M total tokens processed. 92.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -122,10 +122,10 @@ _43,205.1M total tokens processed. 95% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 53,451 | 7,540.3M | 224,032 | 42,659.4M | 6,256 |
+| OpenCode | 53,313 | 7,518.0M | 224,032 | 42,659.4M | 6,256 |
 | Claude Code | 7,902 | 460.8M | 7,902 | 460.8M | 4,646 |
 | OpenCode 2 | 1,414 | 84.8M | 1,414 | 84.8M | 76 |
-| **Total** | **62,767** | **8,086.0M** | **233,348** | **43,205.1M** | **10,978** |
+| **Total** | **62,629** | **8,063.7M** | **233,348** | **43,205.1M** | **10,978** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -145,7 +145,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-19 21:14 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-19 22:07 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
