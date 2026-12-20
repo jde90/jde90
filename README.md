@@ -48,8 +48,8 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 4,399 | 9K | 1.9M | 367.2M | 65.7M | 84.8% | 2,052 | 20.8h |
-| claude-opus-5 | 2,865 | 5K | 983K | 158.3M | 11.8M | 93.0% | 243 | 17.4h |
+| claude-sonnet-5-5 | 4,396 | 9K | 1.9M | 367.1M | 65.6M | 84.8% | 2,049 | 20.8h |
+| claude-opus-5 | 2,848 | 5K | 977K | 157.5M | 11.7M | 93.0% | 241 | 17.3h |
 | gpt-5.6-terra | 372 | 1.7M | 220K | 24.1M | 59K | 93.1% | 20 | 2.9h |
 | claude-opus-5-5 | 138 | 292 | 65K | 21.6M | 1.0M | 95.4% | 2 | 0.8h |
 | deepseek-v4.1-flash-free | 55 | 497K | 13K | 3.8M | 0 | 88.5% | 2 | 0.1h |
@@ -58,16 +58,16 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 | gpt-5.6-luna | 16 | 831K | 17K | 0 | 0 | 0.0% | 9 | 0.3h |
 | claude-haiku-5-5 | 2 | 4 | 1K | 3K | 8K | 32.8% | 1 | 0.0h |
 | nemotron-3.5-super-vl-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **7,926** | **3.5M** | **3.2M** | **579.2M** | **79.1M** | **87.5%** | **2,326** | **42.4h** |
+| **Total** | **7,906** | **3.5M** | **3.2M** | **578.3M** | **78.9M** | **87.5%** | **2,321** | **42.3h** |
 
-_665.2M total tokens processed. 87.5% cache hit rate._
+_664.2M total tokens processed. 87.5% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-sonnet-5-5 | 30,919 | 73K | 15.8M | 4,072.7M | 369.6M | 91.7% | 4,936 | 165.8h |
-| claude-opus-5 | 16,196 | 32K | 4.8M | 2,002.2M | 99.6M | 95.3% | 1,106 | 69.4h |
+| claude-opus-5 | 16,164 | 32K | 4.8M | 1,999.3M | 99.5M | 95.3% | 1,104 | 69.3h |
 | gpt-5.6-luna | 4,297 | 37.9M | 5.4M | 68.6M | 0 | 64.4% | 117 | 48.4h |
 | claude-opus-5-5 | 3,191 | 7K | 1.3M | 550.2M | 24.1M | 95.8% | 21 | 12.5h |
 | gpt-6.2-sol | 2,046 | 50.7M | 486K | 138.4M | 0 | 73.2% | 180 | 8.0h |
@@ -82,9 +82,9 @@ _665.2M total tokens processed. 87.5% cache hit rate._
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | nemotron-3.5-lightning-free | 10 | 84K | 1K | 276K | 0 | 76.6% | 1 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **62,026** | **113.4M** | **31.1M** | **7,325.7M** | **517.4M** | **92.1%** | **6,357** | **324.2h** |
+| **Total** | **61,994** | **113.4M** | **31.0M** | **7,322.8M** | **517.3M** | **92.1%** | **6,355** | **324.1h** |
 
-_7,987.7M total tokens processed. 92.1% cache hit rate._
+_7,984.7M total tokens processed. 92.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -140,10 +140,10 @@ _43,216.0M total tokens processed. 95% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 52,714 | 7,442.1M | 224,143 | 42,670.1M | 6,261 |
+| OpenCode | 52,682 | 7,439.1M | 224,143 | 42,670.1M | 6,261 |
 | Claude Code | 7,898 | 460.7M | 7,905 | 461.0M | 4,648 |
 | OpenCode 2 | 1,414 | 84.8M | 1,414 | 84.8M | 76 |
-| **Total** | **62,026** | **7,987.7M** | **233,462** | **43,216.0M** | **10,985** |
+| **Total** | **61,994** | **7,984.7M** | **233,462** | **43,216.0M** | **10,985** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -163,7 +163,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-20 09:09 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-20 10:14 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
