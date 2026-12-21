@@ -48,8 +48,8 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 3,411 | 7K | 1.3M | 312.5M | 36.5M | 89.5% | 1,330 | 16.2h |
-| claude-opus-5 | 2,572 | 5K | 872K | 143.7M | 10.6M | 93.1% | 214 | 14.4h |
+| claude-sonnet-5-5 | 3,402 | 7K | 1.3M | 312.3M | 36.3M | 89.6% | 1,321 | 16.2h |
+| claude-opus-5 | 2,566 | 5K | 869K | 143.4M | 10.5M | 93.1% | 212 | 14.4h |
 | gpt-5.6-terra | 372 | 1.7M | 220K | 24.1M | 59K | 93.1% | 20 | 2.9h |
 | claude-opus-5-5 | 138 | 292 | 65K | 21.6M | 1.0M | 95.4% | 2 | 0.8h |
 | claude-sonnet-5 | 64 | 128 | 70K | 4.7M | 377K | 92.6% | 6 | 0.1h |
@@ -58,16 +58,16 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 | gpt-5.6-luna | 14 | 761K | 16K | 0 | 0 | 0.0% | 7 | 0.3h |
 | claude-haiku-5-5 | 10 | 20 | 4K | 31K | 54K | 36.4% | 2 | 0.0h |
 | nemotron-3.5-super-vl-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **6,661** | **3.5M** | **2.6M** | **511.0M** | **48.7M** | **90.7%** | **1,574** | **34.8h** |
+| **Total** | **6,646** | **3.5M** | **2.6M** | **510.5M** | **48.5M** | **90.7%** | **1,563** | **34.8h** |
 
-_566.0M total tokens processed. 90.7% cache hit rate._
+_565.2M total tokens processed. 90.7% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-sonnet-5-5 | 31,023 | 73K | 15.8M | 4,072.8M | 370.0M | 91.7% | 4,938 | 165.4h |
-| claude-opus-5 | 15,664 | 31K | 4.7M | 1,951.3M | 96.4M | 95.3% | 1,063 | 67.9h |
+| claude-opus-5 | 15,615 | 31K | 4.6M | 1,947.0M | 96.1M | 95.3% | 1,060 | 67.8h |
 | gpt-5.6-luna | 4,296 | 37.9M | 5.4M | 68.6M | 0 | 64.4% | 115 | 48.4h |
 | claude-opus-5-5 | 3,191 | 7K | 1.3M | 550.2M | 24.1M | 95.8% | 21 | 12.5h |
 | gpt-6.2-sol | 2,046 | 50.7M | 486K | 138.4M | 0 | 73.2% | 180 | 8.0h |
@@ -82,9 +82,9 @@ _566.0M total tokens processed. 90.7% cache hit rate._
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | nemotron-3.5-lightning-free | 10 | 84K | 1K | 276K | 0 | 76.6% | 1 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **61,609** | **113.4M** | **31.0M** | **7,275.5M** | **514.6M** | **92.1%** | **6,316** | **322.2h** |
+| **Total** | **61,560** | **113.4M** | **30.9M** | **7,271.1M** | **514.3M** | **92.1%** | **6,313** | **322.0h** |
 
-_7,934.6M total tokens processed. 92.1% cache hit rate._
+_7,930.0M total tokens processed. 92.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -140,10 +140,10 @@ _43,251.2M total tokens processed. 95% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 52,132 | 7,376.4M | 224,348 | 42,691.8M | 6,270 |
+| OpenCode | 52,083 | 7,371.7M | 224,348 | 42,691.8M | 6,270 |
 | Claude Code | 8,063 | 473.3M | 8,080 | 474.5M | 4,645 |
 | OpenCode 2 | 1,414 | 84.8M | 1,414 | 84.8M | 76 |
-| **Total** | **61,609** | **7,934.6M** | **233,842** | **43,251.2M** | **10,991** |
+| **Total** | **61,560** | **7,930.0M** | **233,842** | **43,251.2M** | **10,991** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -163,7 +163,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-21 10:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-21 11:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
