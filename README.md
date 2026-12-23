@@ -48,7 +48,7 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 1,625 | 3K | 537K | 89.3M | 7.0M | 92.7% | 139 | 8.6h |
+| claude-opus-5 | 1,605 | 3K | 531K | 88.2M | 6.9M | 92.7% | 137 | 8.5h |
 | claude-sonnet-5-5 | 1,320 | 3K | 689K | 131.8M | 15.3M | 89.5% | 121 | 10.3h |
 | deepseek-v4.1-flash-free | 231 | 1.1M | 52K | 25.2M | 0 | 95.7% | 2 | 0.7h |
 | claude-opus-5-5 | 138 | 292 | 65K | 21.6M | 1.0M | 95.4% | 2 | 0.8h |
@@ -59,17 +59,17 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 | gpt-5.6-luna | 15 | 541K | 11K | 0 | 0 | 0.0% | 7 | 0.2h |
 | claude-haiku-5-5 | 8 | 16 | 3K | 27K | 46K | 37.0% | 1 | 0.0h |
 | nemotron-3.5-super-vl-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **3,503** | **1.8M** | **1.5M** | **281.5M** | **24.5M** | **91.4%** | **274** | **21.4h** |
+| **Total** | **3,483** | **1.8M** | **1.4M** | **280.4M** | **24.4M** | **91.4%** | **272** | **21.3h** |
 
-_309.5M total tokens processed. 91.4% cache hit rate._
+_308.3M total tokens processed. 91.4% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 30,455 | 72K | 15.6M | 3,990.9M | 362.8M | 91.7% | 4,964 | 164.8h |
-| claude-opus-5 | 14,799 | 29K | 4.4M | 1,874.5M | 91.4M | 95.3% | 994 | 64.9h |
-| gpt-5.6-luna | 4,292 | 37.5M | 5.4M | 68.6M | 0 | 64.6% | 114 | 48.2h |
+| claude-sonnet-5-5 | 30,389 | 72K | 15.6M | 3,981.2M | 362.0M | 91.7% | 4,964 | 164.5h |
+| claude-opus-5 | 14,777 | 29K | 4.4M | 1,872.9M | 91.3M | 95.3% | 992 | 64.8h |
+| gpt-5.6-luna | 4,291 | 37.5M | 5.4M | 68.6M | 0 | 64.7% | 114 | 48.2h |
 | claude-opus-5-5 | 3,062 | 6K | 1.3M | 530.8M | 22.6M | 95.9% | 20 | 12.1h |
 | gpt-6.2-sol | 2,046 | 50.7M | 486K | 138.4M | 0 | 73.2% | 180 | 8.0h |
 | gpt-5.6-terra | 1,573 | 14.4M | 496K | 121.0M | 59K | 89.3% | 121 | 7.8h |
@@ -84,9 +84,9 @@ _309.5M total tokens processed. 91.4% cache hit rate._
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | nemotron-3.5-lightning-free | 10 | 84K | 1K | 276K | 0 | 76.6% | 1 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **59,663** | **112.6M** | **30.3M** | **7,072.3M** | **499.5M** | **92%** | **6,252** | **314.5h** |
+| **Total** | **59,574** | **112.5M** | **30.2M** | **7,061.0M** | **498.6M** | **92%** | **6,250** | **314.1h** |
 
-_7,714.8M total tokens processed. 92% cache hit rate._
+_7,702.5M total tokens processed. 92% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -143,10 +143,10 @@ _43,311.4M total tokens processed. 95% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 50,462 | 7,177.7M | 224,951 | 42,751.2M | 6,322 |
+| OpenCode | 50,373 | 7,165.4M | 224,951 | 42,751.2M | 6,322 |
 | Claude Code | 7,785 | 452.1M | 8,089 | 475.3M | 4,648 |
 | OpenCode 2 | 1,416 | 84.8M | 1,416 | 84.8M | 78 |
-| **Total** | **59,663** | **7,714.8M** | **234,456** | **43,311.4M** | **11,048** |
+| **Total** | **59,574** | **7,702.5M** | **234,456** | **43,311.4M** | **11,048** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -166,7 +166,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-23 17:18 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-23 18:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
