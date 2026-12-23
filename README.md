@@ -48,7 +48,7 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 1,605 | 3K | 531K | 88.2M | 6.9M | 92.7% | 137 | 8.5h |
+| claude-opus-5 | 1,596 | 3K | 528K | 88.0M | 6.8M | 92.8% | 135 | 8.5h |
 | claude-sonnet-5-5 | 1,320 | 3K | 689K | 131.8M | 15.3M | 89.5% | 121 | 10.3h |
 | deepseek-v4.1-flash-free | 231 | 1.1M | 52K | 25.2M | 0 | 95.7% | 2 | 0.7h |
 | claude-opus-5-5 | 138 | 292 | 65K | 21.6M | 1.0M | 95.4% | 2 | 0.8h |
@@ -59,16 +59,16 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 | gpt-5.6-luna | 15 | 541K | 11K | 0 | 0 | 0.0% | 7 | 0.2h |
 | claude-haiku-5-5 | 8 | 16 | 3K | 27K | 46K | 37.0% | 1 | 0.0h |
 | nemotron-3.5-super-vl-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **3,483** | **1.8M** | **1.4M** | **280.4M** | **24.4M** | **91.4%** | **272** | **21.3h** |
+| **Total** | **3,474** | **1.8M** | **1.4M** | **280.2M** | **24.3M** | **91.4%** | **270** | **21.3h** |
 
-_308.3M total tokens processed. 91.4% cache hit rate._
+_307.9M total tokens processed. 91.4% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 30,389 | 72K | 15.6M | 3,981.2M | 362.0M | 91.7% | 4,964 | 164.5h |
-| claude-opus-5 | 14,777 | 29K | 4.4M | 1,872.9M | 91.3M | 95.3% | 992 | 64.8h |
+| claude-sonnet-5-5 | 30,280 | 72K | 15.5M | 3,968.7M | 361.2M | 91.7% | 4,960 | 164.3h |
+| claude-opus-5 | 14,751 | 29K | 4.4M | 1,870.3M | 91.1M | 95.4% | 989 | 64.8h |
 | gpt-5.6-luna | 4,291 | 37.5M | 5.4M | 68.6M | 0 | 64.7% | 114 | 48.2h |
 | claude-opus-5-5 | 3,062 | 6K | 1.3M | 530.8M | 22.6M | 95.9% | 20 | 12.1h |
 | gpt-6.2-sol | 2,046 | 50.7M | 486K | 138.4M | 0 | 73.2% | 180 | 8.0h |
@@ -84,15 +84,15 @@ _308.3M total tokens processed. 91.4% cache hit rate._
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | nemotron-3.5-lightning-free | 10 | 84K | 1K | 276K | 0 | 76.6% | 1 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **59,574** | **112.5M** | **30.2M** | **7,061.0M** | **498.6M** | **92%** | **6,250** | **314.1h** |
+| **Total** | **59,439** | **112.5M** | **30.2M** | **7,045.8M** | **497.5M** | **92%** | **6,244** | **313.8h** |
 
-_7,702.5M total tokens processed. 92% cache hit rate._
+_7,686.2M total tokens processed. 92% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 75,849 | 151K | 26.1M | 13,655.0M | 563.9M | 96.0% | 3,247 | 310.9h |
+| claude-opus-5 | 75,876 | 151K | 26.1M | 13,656.7M | 564.0M | 96.0% | 3,248 | 311.0h |
 | claude-sonnet-5-5 | 39,551 | 94K | 19.2M | 5,645.9M | 464.5M | 92.4% | 5,072 | 196.2h |
 | claude-sonnet-5 | 33,067 | 68K | 16.2M | 11,528.8M | 469.2M | 96.1% | 321 | 152.6h |
 | claude-opus-5-5 | 16,523 | 39K | 7.0M | 3,276.2M | 124.7M | 96.3% | 79 | 80.4h |
@@ -135,18 +135,18 @@ _7,702.5M total tokens processed. 92% cache hit rate._
 | pool-account-management | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
 | claude-fable-5-1 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.1h |
 | claude-opus-4-8-fast | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **234,456** | **405.8M** | **103.7M** | **41,039.6M** | **1,762.1M** | **95%** | **11,048** | **1,125.2h** |
+| **Total** | **234,483** | **405.8M** | **103.7M** | **41,041.2M** | **1,762.1M** | **95%** | **11,049** | **1,125.3h** |
 
-_43,311.4M total tokens processed. 95% cache hit rate._
+_43,313.1M total tokens processed. 95% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 50,373 | 7,165.4M | 224,951 | 42,751.2M | 6,322 |
-| Claude Code | 7,785 | 452.1M | 8,089 | 475.3M | 4,648 |
+| OpenCode | 50,239 | 7,149.2M | 224,978 | 42,752.9M | 6,323 |
+| Claude Code | 7,784 | 452.1M | 8,089 | 475.3M | 4,648 |
 | OpenCode 2 | 1,416 | 84.8M | 1,416 | 84.8M | 78 |
-| **Total** | **59,574** | **7,702.5M** | **234,456** | **43,311.4M** | **11,048** |
+| **Total** | **59,439** | **7,686.2M** | **234,483** | **43,313.1M** | **11,049** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -166,7 +166,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-23 18:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-23 19:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
