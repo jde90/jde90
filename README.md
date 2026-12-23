@@ -48,8 +48,8 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 2,731 | 5K | 1.1M | 220.5M | 27.8M | 88.8% | 1,268 | 12.4h |
-| claude-opus-5 | 1,926 | 3K | 651K | 108.5M | 8.0M | 93.1% | 159 | 10.1h |
+| claude-sonnet-5-5 | 2,709 | 5K | 1.1M | 217.6M | 27.5M | 88.8% | 1,263 | 12.3h |
+| claude-opus-5 | 1,901 | 3K | 645K | 107.4M | 7.9M | 93.1% | 157 | 10.0h |
 | gpt-5.6-terra | 237 | 749K | 122K | 9.7M | 59K | 92.4% | 14 | 1.8h |
 | deepseek-v4.1-flash-free | 231 | 1.1M | 52K | 25.2M | 0 | 95.7% | 2 | 0.7h |
 | claude-opus-5-5 | 138 | 292 | 65K | 21.6M | 1.0M | 95.4% | 2 | 0.8h |
@@ -58,23 +58,23 @@ _Assistant session sources: Claude Code, Codex, OpenCode, OpenCode 2._
 | gpt-5.6-luna | 17 | 620K | 12K | 0 | 0 | 0.0% | 8 | 0.2h |
 | claude-haiku-5-5 | 8 | 16 | 3K | 27K | 46K | 37.0% | 1 | 0.0h |
 | nemotron-3.5-super-vl-free | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **5,372** | **2.5M** | **2.1M** | **392.6M** | **37.7M** | **90.7%** | **1,450** | **26.2h** |
+| **Total** | **5,325** | **2.5M** | **2.1M** | **388.7M** | **37.2M** | **90.7%** | **1,443** | **26.0h** |
 
-_435.0M total tokens processed. 90.7% cache hit rate._
+_430.6M total tokens processed. 90.7% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 30,896 | 73K | 15.8M | 4,044.9M | 370.0M | 91.6% | 4,983 | 165.5h |
-| claude-opus-5 | 15,183 | 30K | 4.5M | 1,907.0M | 93.4M | 95.3% | 1,023 | 66.2h |
-| gpt-5.6-luna | 4,297 | 37.8M | 5.4M | 68.6M | 0 | 64.5% | 115 | 48.4h |
+| claude-sonnet-5-5 | 30,842 | 73K | 15.7M | 4,038.8M | 369.0M | 91.6% | 4,977 | 165.4h |
+| claude-opus-5 | 15,137 | 30K | 4.5M | 1,903.0M | 93.2M | 95.3% | 1,020 | 66.0h |
+| gpt-5.6-luna | 4,296 | 37.7M | 5.4M | 68.6M | 0 | 64.5% | 115 | 48.3h |
 | claude-opus-5-5 | 3,062 | 6K | 1.3M | 530.8M | 22.6M | 95.9% | 20 | 12.1h |
 | gpt-6.2-sol | 2,046 | 50.7M | 486K | 138.4M | 0 | 73.2% | 180 | 8.0h |
 | claude-haiku-5-5 | 1,672 | 3K | 1.6M | 91.4M | 12.3M | 88.1% | 170 | 0.8h |
 | gpt-5.6-terra | 1,573 | 14.4M | 496K | 121.0M | 59K | 89.3% | 121 | 7.8h |
 | deepseek-v4.1-flash-free | 613 | 4.3M | 160K | 85.3M | 0 | 95.2% | 9 | 1.7h |
-| claude-fable-5-2 | 438 | 1K | 254K | 90.6M | 8.4M | 91.4% | 8 | 4.4h |
+| claude-fable-5-2 | 415 | 1K | 244K | 88.1M | 8.2M | 91.4% | 6 | 3.1h |
 | gpt-6.1-terra | 319 | 1.3M | 45K | 46.9M | 0 | 97.1% | 3 | 1.6h |
 | claude-sonnet-5 | 222 | 444 | 298K | 14.5M | 1.6M | 89.9% | 28 | 0.4h |
 | nemotron-3.5-super-vl-free | 186 | 926K | 66K | 18.8M | 0 | 95.3% | 3 | 0.4h |
@@ -83,15 +83,15 @@ _435.0M total tokens processed. 90.7% cache hit rate._
 | big-pickle | 11 | 406K | 1K | 1.0M | 0 | 71.9% | 2 | 0.0h |
 | nemotron-3.5-lightning-free | 10 | 84K | 1K | 276K | 0 | 76.6% | 1 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **60,668** | **112.9M** | **30.6M** | **7,172.5M** | **508.9M** | **92%** | **6,302** | **317.9h** |
+| **Total** | **60,544** | **112.8M** | **30.5M** | **7,159.9M** | **507.4M** | **92%** | **6,293** | **316.2h** |
 
-_7,825.0M total tokens processed. 92% cache hit rate._
+_7,810.7M total tokens processed. 92% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5 | 75,817 | 151K | 26.1M | 13,652.9M | 563.8M | 96.0% | 3,246 | 310.8h |
+| claude-opus-5 | 75,827 | 151K | 26.1M | 13,653.7M | 563.8M | 96.0% | 3,246 | 310.8h |
 | claude-sonnet-5-5 | 39,539 | 94K | 19.2M | 5,644.9M | 464.1M | 92.4% | 5,068 | 196.2h |
 | claude-sonnet-5 | 33,067 | 68K | 16.2M | 11,528.8M | 469.2M | 96.1% | 321 | 152.6h |
 | claude-opus-5-5 | 16,523 | 39K | 7.0M | 3,276.2M | 124.7M | 96.3% | 79 | 80.4h |
@@ -134,18 +134,18 @@ _7,825.0M total tokens processed. 92% cache hit rate._
 | pool-account-management | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
 | claude-fable-5-1 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.1h |
 | claude-opus-4-8-fast | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **234,372** | **405.8M** | **103.7M** | **41,031.0M** | **1,761.1M** | **95%** | **11,042** | **1,124.9h** |
+| **Total** | **234,382** | **405.8M** | **103.7M** | **41,031.8M** | **1,761.1M** | **95%** | **11,042** | **1,124.9h** |
 
-_43,301.8M total tokens processed. 95% cache hit rate._
+_43,302.6M total tokens processed. 95% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 51,171 | 7,265.2M | 224,869 | 42,741.6M | 6,318 |
-| Claude Code | 8,083 | 474.9M | 8,089 | 475.3M | 4,648 |
+| OpenCode | 51,050 | 7,251.1M | 224,879 | 42,742.4M | 6,318 |
+| Claude Code | 8,080 | 474.7M | 8,089 | 475.3M | 4,648 |
 | OpenCode 2 | 1,414 | 84.8M | 1,414 | 84.8M | 76 |
-| **Total** | **60,668** | **7,825.0M** | **234,372** | **43,301.8M** | **11,042** |
+| **Total** | **60,544** | **7,810.7M** | **234,382** | **43,302.6M** | **11,042** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -165,7 +165,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-23 00:06 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-23 01:10 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
