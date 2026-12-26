@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "jde90",
-  "updated": "2026-12-25",
-  "through": "2026-12-24",
+  "updated": "2026-12-26",
+  "through": "2026-12-25",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 1988,
+  "total": 1991,
   "months": [
     {
       "month": "2020-06",
@@ -398,8 +398,8 @@
     },
     {
       "month": "2026-12",
-      "total": 562,
-      "cumulative": 1988
+      "total": 565,
+      "cumulative": 1991
     }
   ]
 }
