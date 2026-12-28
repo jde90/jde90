@@ -50,8 +50,8 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode,
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-sonnet-5-6 | 1,596 | 8K | 948K | 211.2M | 18.1M | 92.1% | 36 | 6.7h |
 | claude-opus-5-6 | 1,163 | 3K | 1.9M | 84.3M | 56.4M | 59.9% | 279 | 6.2h |
-| claude-opus-5 | 511 | 1K | 168K | 32.0M | 1.7M | 94.7% | 24 | 3.5h |
 | claude-sonnet-5-5 | 496 | 1K | 183K | 31.6M | 8.9M | 78.0% | 204 | 1.9h |
+| claude-opus-5 | 492 | 984 | 163K | 31.0M | 1.7M | 94.7% | 23 | 3.4h |
 | gemini-4-neon | 217 | 6.6M | 2.3M | 1.3M | 0 | 16.5% | 189 | 0.1h |
 | deepseek-v4.1-flash-free | 176 | 649K | 39K | 21.4M | 0 | 97.1% | 2 | 0.6h |
 | claude-fable-5-2 | 53 | 110 | 18K | 7.6M | 435K | 94.6% | 1 | 4.7h |
@@ -60,17 +60,17 @@ _Assistant session sources: Antigravity CLI (agy), Claude Code, Codex, OpenCode,
 | gemini-4-carbon | 20 | 337K | 293K | 90K | 0 | 21.2% | 20 | 0.0h |
 | claude-sonnet-5 | 15 | 30 | 24K | 952K | 177K | 84.3% | 3 | 0.0h |
 | gpt-5.6-luna | 9 | 281K | 5K | 0 | 0 | 0.0% | 5 | 0.1h |
-| **Total** | **4,327** | **8.0M** | **6.0M** | **394.5M** | **86.3M** | **80.7%** | **761** | **24.2h** |
+| **Total** | **4,308** | **8.0M** | **6.0M** | **393.4M** | **86.2M** | **80.7%** | **760** | **24.1h** |
 
-_494.9M total tokens processed. 80.7% cache hit rate._
+_493.8M total tokens processed. 80.7% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-sonnet-5-5 | 27,656 | 64K | 12.3M | 3,551.0M | 325.4M | 91.6% | 5,002 | 142.3h |
-| claude-opus-5 | 11,661 | 23K | 3.5M | 1,140.1M | 63.0M | 94.8% | 829 | 56.5h |
-| gpt-5.6-luna | 3,435 | 28.7M | 4.4M | 61.1M | 0 | 68.0% | 72 | 38.5h |
+| claude-sonnet-5-5 | 27,594 | 64K | 12.2M | 3,526.6M | 324.0M | 91.6% | 5,001 | 141.9h |
+| claude-opus-5 | 11,589 | 23K | 3.5M | 1,109.5M | 61.9M | 94.7% | 826 | 56.3h |
+| gpt-5.6-luna | 3,325 | 28.2M | 4.2M | 61.1M | 0 | 68.4% | 71 | 37.5h |
 | claude-opus-5-5 | 1,950 | 4K | 893K | 308.0M | 11.8M | 96.3% | 16 | 7.6h |
 | claude-sonnet-5-6 | 1,596 | 8K | 948K | 211.2M | 18.1M | 92.1% | 36 | 6.7h |
 | gpt-6.2-sol | 1,570 | 39.2M | 372K | 73.8M | 0 | 65.3% | 175 | 6.6h |
@@ -88,9 +88,9 @@ _494.9M total tokens processed. 80.7% cache hit rate._
 | nemotron-3.5-lightning-free | 10 | 84K | 1K | 276K | 0 | 76.6% | 1 | 0.0h |
 | big-pickle | 5 | 129K | 418 | 511K | 0 | 79.8% | 1 | 0.0h |
 | mimo-v2.6-flash-free | 4 | 37K | 3K | 101K | 0 | 73.0% | 1 | 0.0h |
-| **Total** | **52,648** | **87.4M** | **29.4M** | **5,678.7M** | **488.8M** | **90.8%** | **6,615** | **278.5h** |
+| **Total** | **52,404** | **86.9M** | **29.2M** | **5,623.7M** | **486.3M** | **90.8%** | **6,612** | **276.9h** |
 
-_6,284.5M total tokens processed. 90.8% cache hit rate._
+_6,226.2M total tokens processed. 90.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -151,11 +151,11 @@ _43,733.7M total tokens processed. 94.8% cache hit rate._
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 35,548 | 4,757.1M | 220,330 | 42,161.1M | 6,294 |
+| OpenCode | 35,304 | 4,698.8M | 220,330 | 42,161.1M | 6,294 |
 | OpenCode 2 | 9,430 | 1,095.7M | 9,430 | 1,095.7M | 578 |
 | Claude Code | 7,390 | 420.1M | 7,969 | 465.3M | 4,643 |
 | Antigravity CLI (agy) | 280 | 11.4M | 280 | 11.4M | 218 |
-| **Total** | **52,648** | **6,284.5M** | **238,009** | **43,733.7M** | **11,733** |
+| **Total** | **52,404** | **6,226.2M** | **238,009** | **43,733.7M** | **11,733** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -175,7 +175,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-28 06:17 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-28 07:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
